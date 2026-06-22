@@ -1,2 +1,2 @@
-# crypto-trading-os
-My Crypto Trading Dashboar
+# Crypto Trading OS v0.2
+streamlit run app.py
